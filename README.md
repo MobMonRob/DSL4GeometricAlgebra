@@ -3,7 +3,7 @@ This repository contains code to work with multivector expressions of geometric 
 
 
 ## Disclaimer
-The current state of the project is a proof of concept, so it is not advised to use it in real world applications. If you have feedback or feature suggestions, please create a new GitHub Issue.
+The current state of the project is more than a proof of concept but it is not advised to use it in real world applications. There are too less experiences with bigger programs and applications. If you have feedback or feature suggestions, please create a new GitHub Issue.
 
 Especially be cautious regarding:
 - The documentation may not be up to date.
