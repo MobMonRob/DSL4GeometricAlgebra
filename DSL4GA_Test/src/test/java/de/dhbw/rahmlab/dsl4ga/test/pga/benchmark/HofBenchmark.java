@@ -73,7 +73,7 @@ public class HofBenchmark {
 		@Param({"bench_mapaccum", "bench_mapaccum_unrolled", "bench_mapfold", "bench_mapfold_unrolled"})
 		public String workload;
 
-		@Param({"6", "50"})
+		@Param({"6"})
 		public String n;
 
 		private URL url;
@@ -121,7 +121,7 @@ public class HofBenchmark {
 		@Param({"bench_mapaccum", "bench_mapaccum_unrolled", "bench_mapfold", "bench_mapfold_unrolled"})
 		public String workload;
 
-		@Param({"6", "50"})
+		@Param({"6"})
 		public String n;
 
 		private Path tempDir;

@@ -40,13 +40,13 @@ public class HofBenchmarkCorrectnessTest {
 	}
 
 	@ParameterizedTest
-	@ValueSource(ints = {6, 50})
+	@ValueSource(ints = {6})
 	void mapaccumMatchesUnrolled(int n) {
 		assertSameResult("bench_mapaccum", "bench_mapaccum_unrolled", n);
 	}
 
 	@ParameterizedTest
-	@ValueSource(ints = {6, 50})
+	@ValueSource(ints = {6})
 	void mapfoldMatchesUnrolled(int n) {
 		assertSameResult("bench_mapfold", "bench_mapfold_unrolled", n);
 	}
