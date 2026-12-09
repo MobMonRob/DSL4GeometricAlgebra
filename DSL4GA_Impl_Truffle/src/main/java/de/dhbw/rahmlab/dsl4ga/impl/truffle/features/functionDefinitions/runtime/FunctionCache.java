@@ -104,7 +104,7 @@ final class FunctionCache {
 
 		//Simplify the compounded expr after local simplification of the function in the GACasADi Cache.
 		List<MultivectorVariable> visibleVariables = context.getVisibleSimplificationVariables();
-		flatResult = flatResult.stream().parallel().map(expr -> expr.simplify(visibleVariables)).toList();
+		flatResult = flatResult.stream().map(expr -> expr.simplify(visibleVariables)).toList();
 
 		if (specialization.outputShape == null) {
 			if (createdOutputShape[0] == null) {
@@ -129,7 +129,7 @@ final class FunctionCache {
 				+ "' must produce at least one multivector output.");
 		}
 		List<MultivectorVariable> mainParameters = GeomAlgeLangContext.get().getCurrentExternalArgs().params;
-		List<MultivectorExpression> simplified = flatResult.stream().parallel()
+		List<MultivectorExpression> simplified = flatResult.stream()
 			.map(expr -> expr.simplify(mainParameters))
 			.toList();
 		return deflattenOutput(simplified, outputShape);
