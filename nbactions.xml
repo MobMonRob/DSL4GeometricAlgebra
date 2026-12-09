@@ -118,4 +118,14 @@
                 <exec.workingdir>cga</exec.workingdir>
             </properties>
         </action>
+	<action>
+            <actionName>CUSTOM-Benchmark</actionName>
+            <displayName>Benchmark</displayName>
+            <goals>
+                <goal>package</goal>
+            </goals>
+            <activatedProfiles>
+                <activatedProfile>benchmark</activatedProfile>
+            </activatedProfiles>
+        </action>
 </actions>
